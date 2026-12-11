@@ -7,6 +7,11 @@ updates:
       interval: weekly
     commit-message:
       prefix: build
+    ignore:
+      # Keep Microsoft.Extensions.* on the 10.x major version.
+      - dependency-name: "Microsoft.Extensions.*"
+        update-types:
+          - version-update:semver-major
     groups:
       # One PR for all major updates, one PR for all minor and patch updates.
       major:
